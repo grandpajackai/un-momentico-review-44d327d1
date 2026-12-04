@@ -421,44 +421,90 @@
         <h2>A few questions only you can answer</h2>
         <div class="why-box">
           <span class="why-label">Why this matters</span>
-          <p>We changed everything we could from your notes. These are the things that need your own words, because nothing public should ever guess at your life, your family, or your boundaries. Short answers are perfect.</p>
+          <p>We changed everything we could from your notes. These are the things that need your own words, because nothing public should ever guess at your life, your family, or your boundaries. Type under each question. Everything saves in this browser, and Export my feedback will include every answer.</p>
         </div>
+        <p class="q-save" id="q-save-live">Each answer saves automatically in this browser.</p>
         <div class="confirm-grid">
-          <div class="confirm-item">
+          <div class="confirm-item" data-q="q1">
             <strong>1. Steph’s story, and how much to share</strong>
-            <span>We drafted a short, gentle version of how Steph’s postpartum depression and anxiety were an early sign of the path you’re on now, not the cause. It is marked DRAFT with blanks in brackets. What feels right to share, and is Steph comfortable with it?</span>
+            <span>We wrote a short, gentle draft about how Steph’s postpartum depression and anxiety were an early sign of the path you’re on now, not the cause. It’s marked DRAFT, and the blanks are in [brackets]. What would you like to share, roughly when did it happen, and is Steph comfortable with it being public? Would she like to read it first?</span>
+            <label class="sr-only" for="ans-q1">1. Steph’s story, and how much to share — your answer</label>
+            <textarea id="ans-q1" class="q-answer" data-q="q1" rows="3" placeholder="What to share, roughly when, and whether Steph is comfortable…"></textarea>
           </div>
-          <div class="confirm-item">
+          <div class="confirm-item" data-q="q2">
             <strong>2. The guidance you receive</strong>
-            <span>In your own words, how would you describe the higher guidance you get? When did you first notice it? We want the site to say it the way you would.</span>
+            <span>In your own words, what is it like when a higher message comes through? When did you first notice it? Is there a moment you’d be OK telling publicly? We want the site to say it the way you’d say it at the table.</span>
+            <label class="sr-only" for="ans-q2">2. The guidance you receive — your answer</label>
+            <textarea id="ans-q2" class="q-answer" data-q="q2" rows="3" placeholder="In your own words…"></textarea>
           </div>
-          <div class="confirm-item">
-            <strong>3. One handle for everything</strong>
-            <span>Which handle feels most like you? The accounts checklist has a few ideas (none checked or claimed yet), or keep @realDancab.</span>
+          <div class="confirm-item" data-q="q3">
+            <strong>3. Your handle</strong>
+            <span>Which of these feels most like you: @unmomentico, @takeunmomentico, @unmomenticocoaching, @unmomentico.co, @momenticowithdanny, @dannyunmomentico, @unmomentico_danny? None are checked or claimed yet. Or would you rather keep @realDancab?</span>
+            <label class="sr-only" for="ans-q3">3. Your handle — your answer</label>
+            <textarea id="ans-q3" class="q-answer" data-q="q3" rows="3" placeholder="The handle you’d like, or keep @realDancab…"></textarea>
           </div>
-          <div class="confirm-item">
+          <div class="confirm-item" data-q="q4">
             <strong>4. Take Un Momentico: solo or guests?</strong>
-            <span>Same name in English and Spanish. Do you picture teaching solo, having guests, answering listener questions, or a mix?</span>
+            <span>Same name in English and Spanish. Do you picture teaching on your own, sitting with guests, answering listener questions, or a mix? Anyone you’d love as a first guest?</span>
+            <label class="sr-only" for="ans-q4">4. Take Un Momentico: solo or guests? — your answer</label>
+            <textarea id="ans-q4" class="q-answer" data-q="q4" rows="3" placeholder="Solo, guests, a mix — or first-guest ideas…"></textarea>
           </div>
-          <div class="confirm-item">
+          <div class="confirm-item" data-q="q5">
             <strong>5. What discretion means for your 9-5</strong>
-            <span>What should we always avoid? For example: your face early on, your neighborhood, your schedule, or anything about your work. We’ll never name your employer.</span>
+            <span>What should we always stay away from? Your face early on, your neighborhood, your schedule, anything about your work? We’ll never name your employer. Is it OK to mention your past years answering emergency calls and in the Guard, or should that stay private too?</span>
+            <label class="sr-only" for="ans-q5">5. What discretion means for your 9-5 — your answer</label>
+            <textarea id="ans-q5" class="q-answer" data-q="q5" rows="3" placeholder="What to avoid, and whether the 911 and Guard years can be public…"></textarea>
           </div>
-          <div class="confirm-item">
-            <strong>6. Which services and outcomes to lead with</strong>
-            <span>Spiritual guidance, life purpose coaching, family and couples: which one should people see first, and what changes do you most often see in people after a session?</span>
+          <div class="confirm-item" data-q="q6">
+            <strong>6. Services and outcomes</strong>
+            <span>Spiritual guidance, life purpose coaching, family and couples: which should people see first? And what changes do you most often see in people after a session? (We’ll only use what you tell us.)</span>
+            <label class="sr-only" for="ans-q6">6. Services and outcomes — your answer</label>
+            <textarea id="ans-q6" class="q-answer" data-q="q6" rows="3" placeholder="What people should see first, and the changes you notice…"></textarea>
           </div>
-          <div class="confirm-item">
+          <div class="confirm-item" data-q="q7">
             <strong>7. Your Spanish</strong>
-            <span>We’re aiming for about 70% English and 30% Spanish, in your Miami Spanish. Do you want Spanish posts on their own, Spanglish in the same post, or both?</span>
+            <span>We’re aiming for about 70% English and 30% Spanish, in your Miami Spanish. Do you like Spanish posts on their own, Spanglish mixed in the same post, or both? Any words or phrases you always use?</span>
+            <label class="sr-only" for="ans-q7">7. Your Spanish — your answer</label>
+            <textarea id="ans-q7" class="q-answer" data-q="q7" rows="3" placeholder="Spanish-only, Spanglish, both, or phrases you always use…"></textarea>
           </div>
-          <div class="confirm-item">
-            <strong>8. Three real testimonials</strong>
-            <span>When you have them, three short reflections from past clients, with permission (initials or full name, whichever they prefer).</span>
+          <div class="confirm-item" data-q="q8">
+            <strong>8. “Your session ends when you’re ready”</strong>
+            <span>Is “Your session ends when you’re ready, not when the clock says” still true with 90-minute first sessions and 45-minute follow-ups, or should we retire it?</span>
+            <label class="sr-only" for="ans-q8">8. “Your session ends when you’re ready” — your answer</label>
+            <textarea id="ans-q8" class="q-answer" data-q="q8" rows="3" placeholder="Keep it, change it, or retire it…"></textarea>
           </div>
-          <div class="confirm-item" style="grid-column: 1 / -1">
-            <strong>9. Photos you’re comfortable with</strong>
-            <span>Any recent photos you like. A faceless start is fine: hands, cafecito, light through a window, no street or workplace in frame.</span>
+          <div class="confirm-item" data-q="q9">
+            <strong>9. In person, online, and South Florida</strong>
+            <span>In person, online, or both? And is “South Florida” OK to say publicly?</span>
+            <label class="sr-only" for="ans-q9">9. In person, online, and South Florida — your answer</label>
+            <textarea id="ans-q9" class="q-answer" data-q="q9" rows="3" placeholder="In person, online, or both — and is South Florida OK to say…"></textarea>
+          </div>
+          <div class="confirm-item" data-q="q10">
+            <strong>10. How testimonial clients are named</strong>
+            <span>When the testimonials come in (you said 3+), how would those clients like to be named: initials, first name, or full name?</span>
+            <label class="sr-only" for="ans-q10">10. How testimonial clients are named — your answer</label>
+            <textarea id="ans-q10" class="q-answer" data-q="q10" rows="3" placeholder="Initials, first name, or full name…"></textarea>
+          </div>
+          <div class="confirm-item brand-pick" data-q="brand">
+            <strong>Which brand direction feels like you?</strong>
+            <span>Five looks, same name and voice. Open the page, then tap the one that feels right. Mixing two is fine, and so is “not sure yet.”</span>
+            <p class="brand-link-wrap"><a class="btn" href="../brand-guide/directions.html">Open the five brand directions &rarr;</a></p>
+            <div class="brand-choices" role="group" aria-label="Brand direction">
+              <button type="button" class="brand-btn" data-brand="La Ventana">La Ventana</button>
+              <button type="button" class="brand-btn" data-brand="La Tacita">La Tacita</button>
+              <button type="button" class="brand-btn" data-brand="La Pausa">La Pausa</button>
+              <button type="button" class="brand-btn" data-brand="El Hilo de Luz">El Hilo de Luz</button>
+              <button type="button" class="brand-btn" data-brand="El Sello">El Sello</button>
+              <button type="button" class="brand-btn" data-brand="Not sure yet">Not sure yet</button>
+            </div>
+            <label class="sr-only" for="ans-brandNote">Anything else about the look</label>
+            <textarea id="ans-brandNote" class="q-answer" data-q="brandNote" rows="2" placeholder="Anything else about the look? Mixing two is fine…"></textarea>
+          </div>
+          <div class="confirm-item" data-q="qElse">
+            <strong>Anything else?</strong>
+            <span>Anything we missed, or anything else you’d like Brandon to know.</span>
+            <label class="sr-only" for="ans-qElse">Anything else?</label>
+            <textarea id="ans-qElse" class="q-answer" data-q="qElse" rows="3" placeholder="Anything else you’d like us to know…"></textarea>
           </div>
         </div>
 
@@ -477,8 +523,8 @@
         <button type="button" class="react-btn" data-react="change" aria-pressed="false">Change something</button>
         <button type="button" class="react-btn" data-react="question" aria-pressed="false">Question</button>
       </div>
-      <label class="sr-only" for="note-step-8">Notes for Step 7: What we need from you</label>
-      <textarea id="note-step-8" class="feedback-note" placeholder="Share any answers to the questions above, or notes for Brandon…"></textarea>
+      <label class="sr-only" for="note-step-8">Notes for Step 8: What we need from you</label>
+      <textarea id="note-step-8" class="feedback-note" placeholder="Anything else for Brandon, besides the answers above…"></textarea>
     </div>
       </section>
     </main>

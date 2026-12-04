@@ -846,3 +846,43 @@ h1, h2, h3, h4 {
 .v2-note { display: block; margin: 0 0 12px; padding: 12px 14px; border: 1px solid rgba(226,198,144,.45); border-left: 4px solid #E2C690; border-radius: 10px; background: rgba(255,255,255,.06); font-size: 14.5px; line-height: 1.55; overflow-wrap: anywhere; min-width: 0; }
 .v2-note strong { color: #E2C690; }
 .v2-note a { color: #E2C690; font-weight: 600; }
+
+/* Step 8: one answer box per question */
+#step-8 .confirm-grid { grid-template-columns: 1fr; }
+#step-8 .confirm-item { padding: 16px 16px 14px; }
+.q-answer {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  min-height: 84px;
+  font: 16px/1.45 var(--sans);
+  color: var(--tinta);
+  padding: 11px 12px;
+  border: 1px solid var(--arena);
+  border-radius: 10px;
+  background: #fff;
+  resize: vertical;
+  -webkit-appearance: none;
+}
+.q-answer::placeholder { color: var(--muted); }
+.q-answer:focus { outline: 2px solid var(--oro); outline-offset: 1px; border-color: var(--oro); }
+.brand-link-wrap { margin: 12px 0 4px; }
+.brand-choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.brand-btn {
+  appearance: none;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--arena);
+  background: var(--papel-2);
+  color: var(--monte);
+  cursor: pointer;
+}
+.brand-btn[aria-pressed="true"] {
+  background: var(--monte);
+  color: #F4EFE5;
+  border-color: var(--monte);
+}
+.q-save { margin: 0 0 10px; font-size: 13px; color: var(--muted); }

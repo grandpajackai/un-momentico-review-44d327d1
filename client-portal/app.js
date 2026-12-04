@@ -15,6 +15,22 @@
     { id: 'step-7', num: '7', title: 'Tracking and reporting' },
     { id: 'step-8', num: '8', title: 'What we need from you' }
   ];
+
+  var QUESTIONS = [
+    { id: 'q1', title: "1. Steph’s story, and how much to share" },
+    { id: 'q2', title: "2. The guidance you receive" },
+    { id: 'q3', title: "3. Your handle" },
+    { id: 'q4', title: "4. Take Un Momentico: solo or guests?" },
+    { id: 'q5', title: "5. What discretion means for your 9-5" },
+    { id: 'q6', title: "6. Services and outcomes" },
+    { id: 'q7', title: "7. Your Spanish" },
+    { id: 'q8', title: "8. “Your session ends when you’re ready”" },
+    { id: 'q9', title: "9. In person, online, and South Florida" },
+    { id: 'q10', title: "10. How testimonial clients are named" },
+    { id: 'brand', title: "Which brand direction feels like you?" },
+    { id: 'qElse', title: "Anything else?" }
+  ];
+
   var LABELS = {
     love: 'Love it',
     change: 'Change something',
@@ -56,7 +72,13 @@
       var entry = state[step.id] || {};
       var hasReaction = !!(entry.reaction && LABELS[entry.reaction]);
       var hasNote = !!(entry.note && entry.note.trim());
-      if (hasReaction || hasNote) reviewed += 1;
+      var hasAnswers = false;
+      if (step.id === 'step-8') {
+        var ans = entry.answers || {};
+        hasAnswers = !!(entry.brand && String(entry.brand).trim());
+        Object.keys(ans).forEach(function (k) { if (ans[k] && String(ans[k]).trim()) hasAnswers = true; });
+      }
+      if (hasReaction || hasNote || hasAnswers) reviewed += 1;
 
       var dot = document.querySelector('.rail-dot[data-step-dot="' + step.id + '"]');
       if (dot) {
@@ -130,10 +152,66 @@
     syncCard();
   });
 
+
+  // Step 8: one answer box per question, plus brand-direction buttons
+  (function bindQuestions() {
+    var step8 = document.getElementById('step-8');
+    if (!step8) return;
+    var entry = state['step-8'] || { reaction: '', note: '', answers: {}, brand: '' };
+    if (!entry.answers) entry.answers = {};
+    state['step-8'] = entry;
+
+    var statusEls = step8.querySelectorAll('.save-status');
+    function markSaved() {
+      statusEls.forEach(function (el) { el.textContent = 'Saved in this browser'; });
+      var live = document.getElementById('q-save-live');
+      if (live) live.textContent = 'Saved in this browser';
+    }
+    function persist() {
+      entry.updatedAt = new Date().toISOString();
+      state['step-8'] = entry;
+      saveStore(state);
+      markSaved();
+      updateProgressUI();
+    }
+
+    step8.querySelectorAll('.q-answer').forEach(function (ta) {
+      var qid = ta.getAttribute('data-q');
+      if (qid && entry.answers[qid]) ta.value = entry.answers[qid];
+      ta.addEventListener('input', function () {
+        entry.answers[qid] = ta.value;
+        persist();
+      });
+    });
+
+    var brandBtns = [].slice.call(step8.querySelectorAll('.brand-btn'));
+    function syncBrand() {
+      brandBtns.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', entry.brand === btn.getAttribute('data-brand') ? 'true' : 'false');
+      });
+    }
+    brandBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var val = btn.getAttribute('data-brand');
+        entry.brand = entry.brand === val ? '' : val;
+        persist();
+        syncBrand();
+      });
+    });
+    syncBrand();
+  })();
+
   updateProgressUI();
 
   // Export feedback as clean Markdown
-  function exportFeedback() {
+
+  function isTouchPhone() {
+    return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ||
+      (/Android/i.test(navigator.userAgent) && 'ontouchend' in document);
+  }
+
+  function buildExportMarkdown() {
     var now = new Date();
     var lines = [
       '# Un Momentico Coaching Corp — Danny Cabrera Walkthrough Feedback',
@@ -154,16 +232,81 @@
       lines.push('');
     });
 
-    var blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement('a');
-    a.href = url;
-    a.download = 'un-momentico-danny-feedback-v2.md';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-    showToast('Feedback downloaded (un-momentico-danny-feedback-v2.md).');
+    lines.push('## Answers to questions');
+    lines.push('');
+    var entry8 = state['step-8'] || {};
+    var answers = entry8.answers || {};
+    QUESTIONS.forEach(function (q) {
+      lines.push('### ' + q.title);
+      if (q.id === 'brand') {
+        lines.push('**Pick:** ' + (entry8.brand ? entry8.brand : '(none)'));
+        var bn = (answers.brandNote || '').trim();
+        if (bn) {
+          lines.push('');
+          lines.push(bn);
+        }
+      } else {
+        var a = (answers[q.id] || '').trim();
+        lines.push(a ? a : '(none)');
+      }
+      lines.push('');
+    });
+    return lines.join('\n');
+  }
+
+  function exportFeedback() {
+    var text = buildExportMarkdown();
+    var filename = 'un-momentico-danny-feedback-v2.md';
+    var blob = new Blob([text], { type: 'text/markdown;charset=utf-8' });
+
+    function tryClipboard() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return false; });
+      }
+      return Promise.resolve(false);
+    }
+
+    function downloadFile() {
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.rel = 'noopener';
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      return url;
+    }
+
+    tryClipboard().then(function (copied) {
+      var file;
+      try { file = new File([blob], filename, { type: 'text/markdown' }); } catch (e) { file = null; }
+      if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file], title: 'Un Momentico walkthrough feedback', text: 'Walkthrough feedback for Brandon' })
+          .then(function () { showToast('Share sheet opened. Send the file to Brandon, or save it.'); })
+          .catch(function (err) {
+            if (err && err.name === 'AbortError') return;
+            var url = downloadFile();
+            if (isTouchPhone()) {
+              setTimeout(function () { window.open(url, '_blank'); }, 150);
+              showToast(copied ? 'If the file did not download, use Share from the new tab, or paste from your clipboard.' : 'If the file did not download, use Share from the new tab.');
+            } else {
+              setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+              showToast('Feedback downloaded (' + filename + ').');
+            }
+          });
+        return;
+      }
+      var url = downloadFile();
+      if (isTouchPhone()) {
+        setTimeout(function () { window.open(url, '_blank'); }, 150);
+        showToast(copied ? 'Copied. If the file did not download, use Share from the new tab, or paste from your clipboard.' : 'If the file did not download, use Share from the new tab.');
+      } else {
+        setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+        showToast(copied ? 'Feedback downloaded (' + filename + '). Also copied to your clipboard.' : 'Feedback downloaded (' + filename + ').');
+      }
+    });
   }
 
   ['export-feedback-top', 'export-feedback-rail', 'export-feedback-bottom'].forEach(function (id) {
@@ -180,6 +323,8 @@
         card.querySelectorAll('.react-btn').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
         var ta = card.querySelector('.feedback-note');
         if (ta) ta.value = '';
+        card.querySelectorAll('.q-answer').forEach(function (q) { q.value = ''; });
+        card.querySelectorAll('.brand-btn').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
         var st = card.querySelector('.save-status');
         if (st) st.textContent = 'Saves automatically on this device';
       });
