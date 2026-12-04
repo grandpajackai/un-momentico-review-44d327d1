@@ -27,11 +27,11 @@ People tell me they were nervous before their first session. They didn't know wh
 
 Here's the truth: you don't have to prepare anything.
 
-We slow down. You talk, I listen. Some people come with one clear question. Some come with a feeling they can't name yet. Both are welcome. There's no script, and there's nothing to perform.
+We slow down. You talk, I listen. Some people come with one clear question. Some come with a feeling they can't name yet. Both are welcome. There's no script, there's nothing to perform, and everything you share stays between us.
 
 I'm open about the spirit, energy and faith that guide my own life. That's my story. It isn't a requirement for yours. People of every faith, and of none, sit with me. The only thing I ask is that you arrive open.
 
-Sessions are scheduled for one hour, and I always leave extra time after. I don't believe in cutting someone off in the middle of something important. **Your session ends when you're ready, not when the clock says.**
+A first session is 90 minutes, follow-ups are 45, and I always leave extra time after. I don't believe in cutting someone off in the middle of something important. **Your session ends when you're ready, not when the clock says.**
 
 Most people leave with one thing to sit with, and one small step for the week. Not ten. One.
 
@@ -51,9 +51,9 @@ If someone you love has passed, I want you to hear this clearly: you don't have 
 
 Grief doesn't follow a timeline. It shows up in a song at the grocery store, or on a Tuesday that should have been ordinary. That's not you doing grief wrong. That's love with nowhere to go.
 
-In some sessions I offer medium guidance: a respectful opening to receive messages from loved ones who have passed, when that gift is present. I hold it with care and humility, and I never promise a specific message or outcome. Sometimes the most important part of the hour is simply talking about the person: their laugh, their habits, the way they said your name.
+When grief comes into a session, I don't rush it. I share whatever guidance I receive with care and humility, and I never promise a specific message or outcome. Sometimes the most important part of the time together is simply talking about the person: their laugh, their habits, the way they said your name.
 
-If that's where you are, this space is open to you. And please keep leaning on your doctor, your counselor and your people too. This work sits alongside them, not in place of them.
+If that's where you are, this space is open to you. And please keep leaning on your doctor, your counselor and your people too. I'm not a doctor, therapist or mental-health provider. This work sits alongside them, not in place of them.
 
 ## Until next week
 
@@ -62,13 +62,15 @@ Reply to this email and tell me what you'd like me to write about next. I read e
 Blessings and love,
 Danny
 
-*Un Momentico Coaching Group · @realDancab*
+*Un Momentico Coaching Corp · @{{HANDLE}}*
 
 ---
 
-**Footer (required before any send):** You're receiving this because you signed up for Un Momentico notes. Unsubscribe anytime. This note is for spiritual and personal insight and is not a substitute for medical, psychological, legal or financial advice.
+**Footer (required before any send):** You're receiving this because you signed up for Un Momentico notes. Unsubscribe anytime. This note is spiritual coaching and guidance for personal insight. Danny is not a doctor, therapist or mental-health provider, and this is not a substitute for medical, psychological, legal or financial advice.
 
 **Notes for review:**
 - "In a Cuban home..." meaning: general cultural meaning, not a claim about his specific family. Confirm Danny is happy with it.
-- Mediumship paragraph uses the careful wording (to confirm with Danny).
+- Grief paragraph rewritten (Dec 2026): no mediumship service, no promised messages.
+- Handle is a placeholder until Danny picks one new handle for all platforms.
+- Spanish: a short Spanish closing paragraph per issue would keep the newsletter near the 70/30 English-to-Spanish mix. “I speak Miami Spanish” fits a future intro line.
 - No booking link: none is live yet. Add one only when booking exists.

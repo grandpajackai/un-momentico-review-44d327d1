@@ -1,0 +1,410 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>What changed (v2) · Un Momentico walkthrough</title>
+<style>
+body{margin:0;background:#F4EFE6;color:#1C1917;font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{background:#1E3A32;color:#F4EFE6;padding:12px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.top a{color:#E2C690;font-weight:600;text-decoration:none}
+main{max-width:980px;margin:0 auto;padding:24px 18px 60px}h1{font-family:Georgia,"Libre Caslon Text",serif;font-weight:400;font-size:clamp(28px,5vw,42px);margin:.2em 0}
+h2{font-family:Georgia,serif;font-weight:400;color:#1E3A32;border-top:1px solid #d8cfbf;padding-top:18px;margin-top:30px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;margin:10px 0;display:block;overflow-x:auto}th,td{border:1px solid #e3dccf;padding:8px 10px;vertical-align:top;text-align:left}th{background:#EAE2D3}
+code{background:#EAE2D3;padding:1px 5px;border-radius:3px;font-size:.9em}hr{border:0;border-top:1px solid #d8cfbf}
+</style></head><body><div class="top"><strong>Un Momentico · What changed in v2</strong><a href="index.html">&larr; Back to the walkthrough</a></div><main><h1>Changes for review — Un Momentico, round 2</h1>
+<p><strong>Date:</strong> December 4, 2026 · <strong>Walkthrough version:</strong> v2
+<strong>What this is:</strong> every change made from Danny’s walkthrough feedback, grouped by asset. Each line shows where it changed, what it said before, what it says now, and which note it answers.</p>
+<p><strong>Feedback key</strong>
+- <strong>F1</strong> Name: Un Momentico Coaching Corp
+- <strong>F2</strong> Titles: Spiritual Affairs Consultant and Life Purpose Coach; no credentials; “no formal training, direct higher guidance”
+- <strong>F3</strong> No mediumship service; coaching and guidance; honest limits; 90 / 45-minute sessions; no prices
+- <strong>F4</strong> Confidentiality and discretion
+- <strong>F5</strong> Steph’s story (draft only)
+- <strong>F6</strong> Show name: <em>Take Un Momentico</em> in both languages
+- <strong>F7</strong> About 70% English / 30% Spanish; “I speak Miami Spanish”
+- <strong>F8</strong> Full-time 9-5: no employer or schedule; careful with face and location; 3+ testimonials
+- <strong>F9</strong> One handle placeholder plus unchecked ideas
+- <strong>F10</strong> Nothing exists yet (domain expired, Workspace later)
+- <strong>F11</strong> Brand visuals: keep everything; offer directions; window is one option</p>
+<hr />
+<h2>1. Preview website (<code>preview-site/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Page / section</th>
+<th>Before</th>
+<th>After</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every page: title, header, footer, schema</td>
+<td>“Un Momentico Coaching Group”</td>
+<td>“Un Momentico Coaching Corp”</td>
+<td>F1</td>
+</tr>
+<tr>
+<td>Footer and schema job title</td>
+<td>Life Purpose Coach and spiritual guide</td>
+<td>Spiritual Affairs Consultant and Life Purpose Coach</td>
+<td>F2</td>
+</tr>
+<tr>
+<td>Footer fine print</td>
+<td>Not a substitute for medical… advice</td>
+<td>Adds: not a doctor, therapist or mental-health provider; sessions are confidential</td>
+<td>F3, F4</td>
+</tr>
+<tr>
+<td>Footer Instagram link</td>
+<td><code>@realDancab</code></td>
+<td><code>@{{HANDLE}}</code> placeholder</td>
+<td>F9</td>
+</tr>
+<tr>
+<td>Service area</td>
+<td>Named cities / neighborhood</td>
+<td>“South Florida, by appointment, and online”</td>
+<td>F8</td>
+</tr>
+<tr>
+<td>Home: eyebrow and page title</td>
+<td>Spiritual guidance, mediumship and life purpose coaching</td>
+<td>Spiritual guidance and life purpose coaching</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>Home: Spanish headline</td>
+<td>“Tómate un momentico.”</td>
+<td>“Take un momentico.”</td>
+<td>F6</td>
+</tr>
+<tr>
+<td>Home: photo caption</td>
+<td>Life Purpose Coach and spiritual guide, with a neighborhood</td>
+<td>Spiritual Affairs Consultant and Life Purpose Coach (no place)</td>
+<td>F2, F8</td>
+</tr>
+<tr>
+<td>Home: session clock</td>
+<td>One hour, extra time after</td>
+<td>First session 90 minutes, follow-ups 45 (signature line kept, marked to confirm)</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>Home: “Loved ones” section</td>
+<td>Danny sometimes receives messages from people who have died; links to mediumship pages</td>
+<td>“Guidance from beyond the textbook”: no formal training, direct higher guidance, honest limits; links to “What a session is, and isn’t”</td>
+<td>F2, F3</td>
+</tr>
+<tr>
+<td>Home: new trust block</td>
+<td>—</td>
+<td>“What you bring here stays here.” Confidential / Discreet / Honest about limits</td>
+<td>F4</td>
+</tr>
+<tr>
+<td>Home: about strip</td>
+<td>Named past jobs, city and career</td>
+<td>“Years answering calls for help” and “years in uniform”, both marked to confirm he wants them public</td>
+<td>F8</td>
+</tr>
+<tr>
+<td>Home: sample testimonials</td>
+<td>One sample was about messages from loved ones</td>
+<td>Changed to spiritual guidance; note says Danny expects 3+ real ones</td>
+<td>F3, F8</td>
+</tr>
+<tr>
+<td>About: timeline</td>
+<td>Past jobs with city, degrees, emergency-services career, conferences</td>
+<td>Service years (to confirm), “[Year] A season at home (draft)”, 2023 calling with no formal training; degrees and career removed</td>
+<td>F2, F5, F8</td>
+</tr>
+<tr>
+<td>About: Steph</td>
+<td>—</td>
+<td>Short DRAFT box, pending Danny’s and Steph’s review: postpartum depression and anxiety as an early sign, not the cause; blanks in [brackets]; EN + ES</td>
+<td>F5</td>
+</tr>
+<tr>
+<td>About: new sections</td>
+<td>—</td>
+<td>“No formal training, and no pretending” and “Discreet by design”</td>
+<td>F2, F4</td>
+</tr>
+<tr>
+<td>About: language</td>
+<td>Spanish and English</td>
+<td>“Speaks Miami Spanish”</td>
+<td>F7</td>
+</tr>
+<tr>
+<td>Sessions</td>
+<td>One-hour sessions; four services incl. mediumship</td>
+<td>90 / 45 minutes; three ways in (guidance, purpose, family); confidential note; privacy fact; trust block</td>
+<td>F3, F4</td>
+</tr>
+<tr>
+<td>Your first session</td>
+<td>One hour; “a message may come”</td>
+<td>90 minutes; “guidance”; prep item “Know that it stays private”; not-a-doctor note</td>
+<td>F3, F4</td>
+</tr>
+<tr>
+<td>Questions (FAQ)</td>
+<td>Mediumship questions; one hour</td>
+<td>“Honest limits” group: “Is this about contacting someone who has passed?”, “Does Danny have formal training or certifications?”; 90 / 45; confidentiality answer</td>
+<td>F2, F3, F4</td>
+</tr>
+<tr>
+<td>Request a session (booking)</td>
+<td>Session length one hour; Instagram @realDancab</td>
+<td>First (90 min) / Follow-up (45 min); “What would you like help with?”; confidentiality note under the form; side panel “Confidential and discreet”; <code>@{{HANDLE}}</code></td>
+<td>F3, F4, F9</td>
+</tr>
+<tr>
+<td>Privacy</td>
+<td>Coaching Group</td>
+<td>Coaching Corp; not a doctor; new “Confidentiality and discretion” section</td>
+<td>F1, F3, F4</td>
+</tr>
+<tr>
+<td>Service pages</td>
+<td>Mediumship page; credentials lines on purpose page</td>
+<td>Mediumship page removed; purpose page says no formal training; guidance page adds “a guarantee of any specific message” and “not a doctor…” to what it isn’t; trust block on each</td>
+<td>F2, F3, F4</td>
+</tr>
+<tr>
+<td>Journal</td>
+<td>“What to expect from a medium reading”, “What mediumship is, and isn’t”</td>
+<td>New: “What does a life purpose coach do?” and “What a session is, and what it isn’t” (both EN + ES); old pages removed</td>
+<td>F3</td>
+</tr>
+</tbody>
+</table>
+<h2>2. Brand guide (<code>brand-guide/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Before</th>
+<th>After</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name strip, lockups, business card</td>
+<td>Coaching Group</td>
+<td>Coaching Corp</td>
+<td>F1</td>
+</tr>
+<tr>
+<td>Lede and business-card title</td>
+<td>Life Purpose Coach</td>
+<td>Spiritual Affairs Consultant and Life Purpose Coach</td>
+<td>F2</td>
+</tr>
+<tr>
+<td>The mark</td>
+<td>Window presented as final</td>
+<td>“Under review (Dec 2026)” note linking the four directions; visuals unchanged</td>
+<td>F11</td>
+</tr>
+<tr>
+<td>Voice: Spanish</td>
+<td>Neighborhood Spanish note</td>
+<td>“Miami Spanish… aim for about 70% English and 30% Spanish”</td>
+<td>F7</td>
+</tr>
+<tr>
+<td>Voice table</td>
+<td>Credential-style lines</td>
+<td>No credentials; adds “What you bring here stays here”</td>
+<td>F2, F4</td>
+</tr>
+<tr>
+<td>Photo shot list</td>
+<td>Doorway in named neighborhoods</td>
+<td>No recognizable street, sign or workplace; face and location low-key early on</td>
+<td>F8</td>
+</tr>
+<tr>
+<td>New page</td>
+<td>—</td>
+<td><code>directions.html</code>: four directions with concept sketches (phone-friendly)</td>
+<td>F11</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Brand directions (new)</h2>
+<p><code>brand-guide/directions.html</code> and <code>BRAND-DIRECTIONS.md</code>: La Ventana (window, simplified), La Tacita (the little cup), La Pausa (the comma), El Hilo de Luz (thread of light). Colours, voice and the slide 4 definition stay as they are. <strong>F11</strong></p>
+<h2>4. Vision deck (<code>deck/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Slide</th>
+<th>Before</th>
+<th>After</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cover</td>
+<td>—</td>
+<td>“Updated December 4, 2026 after Danny’s feedback (v2)”</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Why now</td>
+<td>Domain / email status to confirm</td>
+<td>Nothing set up yet: website, brand email, domain; current handle note</td>
+<td>F10, F9</td>
+</tr>
+<tr>
+<td>His story</td>
+<td>Named past jobs, degrees step</td>
+<td>Service years generalized; “A season at home” (Steph, draft); “Now” shows both titles and no formal training; his job is never named</td>
+<td>F2, F5, F8</td>
+</tr>
+<tr>
+<td>Show slides</td>
+<td>Tómate Un Momentico (Spanish)</td>
+<td><em>Take Un Momentico</em> in both languages; solo vs guest open</td>
+<td>F6</td>
+</tr>
+<tr>
+<td>Session dial</td>
+<td>60</td>
+<td>90, “minutes, unhurried”</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>Positioning</td>
+<td>Messages from loved ones item</td>
+<td>Removed; 90 / 45 and confidential vow; new scope text</td>
+<td>F3, F4</td>
+</tr>
+<tr>
+<td>Pillars / channels / roadmap</td>
+<td>Spanish optional; @realDancab</td>
+<td>70/30 and Miami Spanish; <code>@{{HANDLE}}</code>; 3+ testimonials</td>
+<td>F7, F9, F8</td>
+</tr>
+<tr>
+<td>Slide 4 definition</td>
+<td>—</td>
+<td>Kept exactly</td>
+<td>F11</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Content drafts (<code>content/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Before</th>
+<th>After</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Review sheet</td>
+<td>17 pieces, old copy</td>
+<td>Rebuilt from the updated drafts; v2 note at the top; carousels 1–3 flagged “updated copy, old images”</td>
+<td>all</td>
+</tr>
+<tr>
+<td>Carousel 1 (first session)</td>
+<td>One hour</td>
+<td>90 minutes; confidential</td>
+<td>F3, F4</td>
+</tr>
+<tr>
+<td>Carousel 2</td>
+<td>Mediumship myths</td>
+<td>“5 things people get wrong about spiritual guidance”</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>Carousel 3 (story)</td>
+<td>Employer-adjacent details, degree, city</td>
+<td>No employer, degree or city; discretion note; Steph’s part waits for approval</td>
+<td>F8, F5</td>
+</tr>
+<tr>
+<td>Video 1</td>
+<td>Named city</td>
+<td>“What years of answering 911 calls taught me”, no city (confirm he wants it public)</td>
+<td>F8</td>
+</tr>
+<tr>
+<td>Video 3</td>
+<td>Mediumship explainer</td>
+<td>“Spiritual guidance isn’t what the movies show”</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>All videos</td>
+<td>—</td>
+<td>Faceless / voice-over option; 70/30 note</td>
+<td>F7, F8</td>
+</tr>
+<tr>
+<td>Newsletter #1</td>
+<td>One hour; grief paragraph about messages</td>
+<td>90 / 45; confidentiality; grief paragraph rewritten; not-a-doctor line; footer Coaching Corp · <code>@{{HANDLE}}</code></td>
+<td>F1, F3, F4, F9</td>
+</tr>
+<tr>
+<td>Blog 1 (first session)</td>
+<td>One hour; credentials; mediumship link</td>
+<td>90 minutes; confidential; no credentials; no mediumship link</td>
+<td>F2, F3, F4</td>
+</tr>
+<tr>
+<td>Blog 2</td>
+<td>“What to expect from a medium reading”</td>
+<td>“What does a life purpose coach do?” (SEO draft)</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>Long-form package</td>
+<td><em>Take Un Momentico</em> / <em>Tómate Un Momentico</em></td>
+<td><em>Take Un Momentico</em> in both languages; solo vs guest open; 70/30</td>
+<td>F6, F7</td>
+</tr>
+<tr>
+<td>Outreach 1–3</td>
+<td>Mediumship lines; @realDancab; one-hour call</td>
+<td>No mediumship; <code>@{{HANDLE}}</code>; signed “Un Momentico Coaching Corp”; corporate note: never pitch his own employer or its partners; “confidential conversation”</td>
+<td>F1, F3, F8, F9</td>
+</tr>
+</tbody>
+</table>
+<h2>6. Rollout plan (<code>rollout-plan/</code>)</h2>
+<ul>
+<li>Name, titles, no mediumship pillar (now “Guidance from above, honestly”), 90 / 45, no prices. <strong>F1–F3</strong></li>
+<li>New: <strong>Discretion and privacy</strong> (no employer, workplace or schedule; faceless first; no geotags; never pitch his employer). <strong>F8</strong></li>
+<li>New: <strong>One handle for every platform</strong>, with seven unchecked ideas. <strong>F9</strong></li>
+<li>New: <strong>70 / 30 language mix</strong>; show keeps one name. <strong>F6, F7</strong></li>
+<li>Baseline: nothing exists yet; <code>unmomentico.biz</code> expired; Workspace later. <strong>F10</strong></li>
+<li>LinkedIn only if it doesn’t expose his day job. 3+ testimonials. <strong>F8</strong></li>
+</ul>
+<h2>7. Accounts checklist (<code>accounts-checklist/</code>)</h2>
+<ul>
+<li>New “Where things stand” box: nothing exists yet, domain expired, new Google Workspace later, current vs new handle, discretion. <strong>F10, F8, F9</strong></li>
+<li>New first step: <strong>Choose one handle</strong>; handle ideas listed as unchecked. <strong>F9</strong></li>
+<li>Booking: First (90 min) and Follow-up (45 min), no prices, confidential intake. <strong>F3, F4</strong></li>
+<li>LinkedIn: default keep separate; no credentials on the brand. <strong>F2, F8</strong></li>
+</ul>
+<h2>8. Walkthrough (<code>client-portal/</code>)</h2>
+<ul>
+<li>Version 2 note with the main changes and a link to this page. Confidential and discreet note. <strong>all, F4</strong></li>
+<li>Brand step leads with the four directions. Website step lists “What a session is and isn’t” instead of the mediumship page. Show name in both languages. <strong>F11, F3, F6</strong></li>
+<li>Accounts step reflects where things stand. <strong>F10</strong></li>
+<li>Step 8 replaced with the new questions. Feedback now saves as a fresh round (v2). <strong>—</strong></li>
+</ul>
+<h2>Still waiting on Danny</h2>
+<p>See <a href="index.html#step-8">Step 8 of the walkthrough</a>. Carousel slide images (and the motion previews) will be re-rendered after he picks a brand direction.</p></main></body></html>

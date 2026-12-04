@@ -13,7 +13,7 @@ Hi [Name],
 
 I’m Danny Cabrera, a life purpose coach working under the name Un Momentico — “a little moment.” I’m writing to introduce a possible wellness partnership for the people at [Company].
 
-This would not be clinical mental health care, and it would not take the place of a therapist, a doctor, or your existing employee assistance program. What I offer is spiritual and life-purpose support: a quiet, one-hour conversation where someone can pause, talk honestly, and discern what they need next. People of every faith are welcome, and so are people of none. Sessions can be in English or Spanish.
+This would not be clinical mental health care, and it would not take the place of a therapist, a doctor, or your existing employee assistance program. What I offer is spiritual and life-purpose support: a quiet, confidential conversation where someone can pause, talk honestly, and discern what they need next. People of every faith are welcome, and so are people of none. Sessions can be in English or Spanish.
 
 Some teams use this as an optional resource for staff who are carrying grief, feeling stuck, or simply needing a moment to hear themselves think. There is no pressure to believe what I believe, and I don’t promise a particular outcome.
 
@@ -21,10 +21,12 @@ If it would be helpful, I can share a short one-pager or walk you through what a
 
 Blessings and love,
 Danny Cabrera
-Un Momentico
+Un Momentico Coaching Corp
 [email / phone — to confirm]
-@realDancab
+@{{HANDLE}}
 
 ---
 
 **To confirm before any send:** who at [Company] should receive this; whether Danny wants to offer a lunch-and-learn, optional one-to-one sessions, or only a conversation first; and the email and phone to use. Leave any talk of cost out of this note. Keep any later scope conversation off this page until Danny signs off.
+
+**Discretion (Dec 2026):** Danny still works a full-time 9-5. Never send this to his own employer, its clients or partners, and never mention his day job.

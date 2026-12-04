@@ -254,3 +254,17 @@ html.review .tcard .sample{background:#B3261E;color:#fff;border-color:#B3261E}
 .soon h2{font-size:var(--step-2);color:var(--monte);margin-bottom:10px}
 .soon p{color:var(--tinta-2);max-width:54ch;margin:0}
 @media (max-width:860px){.soon-copy{grid-column:1 / -1}}
+
+/* ---- Dec 2026 feedback round: trust block, draft marker, form trust note ---- */
+.trust{padding:clamp(56px,8vw,112px) 0;background:var(--papel,#F4EFE5);border-top:1px solid rgba(30,58,50,.12);border-bottom:1px solid rgba(30,58,50,.12)}
+.trust .wrap.grid{align-items:start}
+.trust-h{grid-column:1 / span 5}
+.trust-h h2{font-family:var(--display);font-weight:400;font-size:var(--step-3,2.2rem);line-height:1.1;color:var(--monte,#1E3A32);margin:.3em 0 0}
+.trust-list{grid-column:7 / span 6;list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.trust-list li{border-left:3px solid var(--oro,#B8864B);padding:2px 0 2px 18px}
+.trust-list h3{font-family:var(--serif);font-size:1.15rem;margin:0 0 4px;color:var(--monte,#1E3A32)}
+.trust-list p{margin:0;font-family:var(--sans);font-size:var(--step-0,1rem);line-height:1.55;color:var(--tinta-2,#4A433A)}
+@media (max-width:860px){.trust-h,.trust-list{grid-column:1 / -1}}
+.draft{border:2px dashed #B3261E;background:rgba(179,38,30,.04);padding:14px 18px 6px;margin:28px 0;border-radius:4px}
+.draft-tag{display:inline-block;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#B3261E;padding:3px 10px;border-radius:3px;margin:0 0 8px}
+.form-trust{font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--tinta-2,#4A433A);border-left:3px solid var(--oro,#B8864B);padding:4px 0 4px 12px;margin:6px 0 16px}

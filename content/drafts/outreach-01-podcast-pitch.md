@@ -12,7 +12,7 @@ Hi [Host Name],
 
 My name is Danny Cabrera. I sit with people in spiritual and life-purpose conversations under the name Un Momentico — “a little moment.” I’m writing because I think I could be a calm, useful guest for [Podcast Name].
 
-The work is open to people of every faith, and of none. I also offer mediumship, held carefully, with no promises about what will come through. In a Cuban home, when someone says *un momentico*, you stop and you look at the person in front of you. That’s the tone I would bring to your show.
+The work is open to people of every faith, and of none. I have no formal training, and I say so. What I bring is guidance I receive from above, shared carefully, with no promises. In a Cuban home, when someone says *un momentico*, you stop and you look at the person in front of you. That’s the tone I would bring to your show.
 
 A few threads we could follow:
 
@@ -27,9 +27,9 @@ If this feels like a fit, I’d love to talk. If the timing isn’t right, I wis
 
 Blessings and love,
 Danny Cabrera
-Un Momentico
+Un Momentico Coaching Corp
 [email / phone — to confirm]
-@realDancab
+@{{HANDLE}}
 
 ---
 
@@ -37,4 +37,4 @@ Un Momentico
 
 Hi [Host Name] — just floating this again in case it’s useful. Happy to skip it if the calendar is full. Blessings and love, Danny.
 
-**To confirm before any send:** the public-safety story (only if Danny is comfortable telling it on a podcast); whether to mention mediumship in the first note; the email and phone to use; and the specific episode angle for that show.
+**To confirm before any send:** the past 911 story (only if Danny is comfortable telling it on a podcast; never his current job); how he wants to describe the guidance he receives; the email and phone to use; and the specific episode angle for that show.

@@ -3,7 +3,7 @@
 
   document.documentElement.classList.add('js-ready');
 
-  var STORAGE_KEY = 'un_momentico_danny_feedback_v3';
+  var STORAGE_KEY = 'un_momentico_danny_feedback_v4';
   var STEP_META = [
     { id: 'step-0', num: '0', title: 'Welcome' },
     { id: 'step-1', num: '1', title: 'The vision' },
@@ -136,8 +136,9 @@
   function exportFeedback() {
     var now = new Date();
     var lines = [
-      '# Un Momentico Coaching Group — Danny Cabrera Walkthrough Feedback',
+      '# Un Momentico Coaching Corp — Danny Cabrera Walkthrough Feedback',
       '',
+      'Walkthrough version: v2 (updated December 4, 2026 after your first round of feedback)',
       'Exported: ' + now.toLocaleString('en-US', { timeZone: 'America/New_York' }) + ' ET',
       'Send or share this file with Brandon at brandon@gil.marketing whenever you are ready.',
       ''
@@ -157,12 +158,12 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = 'un-momentico-danny-feedback.md';
+    a.download = 'un-momentico-danny-feedback-v2.md';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-    showToast('Feedback downloaded (un-momentico-danny-feedback.md).');
+    showToast('Feedback downloaded (un-momentico-danny-feedback-v2.md).');
   }
 
   ['export-feedback-top', 'export-feedback-rail', 'export-feedback-bottom'].forEach(function (id) {
